@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Урок 33 - Електронний посібник</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .image-placeholder {
+            text-align: center;
+            margin: 20px 0;
+            padding: 20px;
+            background-color: #f0f0f0;
+            border: 2px dashed #cccccc;
+            border-radius: 5px;
+        }
+        .image-placeholder img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ccc;
+        }
+        .image-placeholder p {
+            margin-top: 10px;
+            color: #666;
+            font-style: italic;
+        }
+        .questions-list {
+            background-color: #f8f9fa;
+            padding: 20px 20px 20px 40px;
+            border-left: 4px solid #1a3b5c;
+            border-radius: 0 5px 5px 0;
+        }
+        .task-notice {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px 20px;
+            margin-bottom: 25px;
+            border-radius: 0 5px 5px 0;
+            color: #856404;
+        }
+        .task-notice ul {
+            margin: 5px 0 0 20px;
+            padding: 0;
+        }
+        pre {
+            background-color: #f4f4f4;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body id="top">
+
+    <header class="main-header">
+        <div class="header-inner">
+            <h1>Електронний кабінет: Веб-дизайн</h1>
+            
+            <div class="search-box">
+                <input type="text" placeholder="Пошук...">
+                <button type="button">🔍</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        
+    <aside class="sidebar">
+            <h3>Розділи посібника</h3>
+            <ul class="lesson-nav">
+                <li><a href="index.html#theme1">Тема 1 Створення й підтримка веб-ресурсів</a></li>
+                <li><a href="index.html#theme2">Тема 2 Розробка веб-сайту</a></li>
+                <li><a href="index.html#theme3">Тема 3 Базові технології створення веб-сторінок</a></li>
+                <li><a href="#">Програми для навчання</a></li>
+            </ul>
+
+            <h3 class="nav-divider">Дії</h3>
+            <ul class="action-nav">
+                <li><a href="sources.html">Використані матеріали</a></li>
+                <li><a href="registration.html">Реєстрація студентів</a></li>
+                <li><a href="feedback.html">Зворотний зв'язок</a></li>
+            </ul>
+        </aside>
+        <main class="content">
+            <h2>Урок 33 ВСТАВКА ГІПЕРПОСИЛАНЬ</h2>
+            
+            <div class="lesson-text">
+
+                <div class="task-notice">
+                    <strong>Завдання до уроку:</strong>
+                    <ul>
+                        <li>Законспектувати у зошит урок №33 та зробити звіт у текстовому процесорі.</li>
+                        <li>На кожний приклад 1-7 створити файл з ім'ям: <strong>Урок 33-1_Ваше прізвище.html</strong>, ...<strong>Урок 33-7_Ваше прізвище.html</strong>.</li>
+                        <li>Виконані приклади відправити в електронному кабінеті.</li>
+                    </ul>
+                </div>
+         
+                <p>Вставка гіперпосилань — це одна з найфундаментальніших і найважливіших операцій у веб-розробці. Гіперпосилання, або просто посилання, дозволяють зв'язувати різні вебсторінки, файли, ділянки на одній сторінці або навіть адреси електронної пошти. В HTML це робиться за допомогою тегу <code>&lt;a&gt;</code> (від англ. <em>"anchor"</em> — якір).</p>
+                
+                <h3>Базовий синтаксис гіперпосилання</h3>
+                <p>Основний синтаксис для створення посилання виглядає так:</p>
+                <p><code>&lt;a href="URL_адреса_призначення"&gt;Текст посилання або зображення&lt;/a&gt;</code></p>
+<ul>
+                    <li><strong>&lt;a&gt;</strong>: Відкриваючий тег, що позначає початок посилання.</li>
+                    <li><strong>href (Hypertext Reference)</strong>: Це обов'язковий атрибут, який вказує URL-адресу (шлях) до ресурсу, на який буде переходити користувач при натисканні. Це може бути інша вебсторінка, файл, частина поточної сторінки тощо.</li>
+                    <li><strong>Текст посилання або зображення</strong>: Це те, що користувач бачитиме на сторінці і на що він зможе натиснути. Це може бути текст, зображення або навіть інші HTML-елементи.</li>
+                    <li><strong>&lt;/a&gt;</strong>: Закриваючий тег, що позначає кінець посилання.</li>
+                </ul>
+
+                <p><strong>Приклад: Посилання на іншу вебсторінку</strong></p>
+                <pre><code>&lt;p&gt;Відвідайте &lt;a href="https://www.google.com"&gt;Google&lt;/a&gt;.&lt;/p&gt;</code></pre>
+                <p>У цьому прикладі текст "Google" буде посиланням, і при натисканні на нього користувач перейде на головну сторінку Google.</p>
+
+                <hr style="margin: 30px 0; border: 0; border-top: 1px solid #ccc;">
+
+                <h3>Типи гіперпосилань</h3>
+                
+                <h4>1. Зовнішні посилання (абсолютні URL)</h4>
+                <p>Ведуть на інший вебсайт. Вони завжди починаються з протоколу (<code>http://</code> або <code>https://</code>).</p>
+                <pre><code>&lt;p&gt;Дізнайтеся більше на &lt;a href="https://uk.wikipedia.org/wiki/CSS"&gt;сторінці CSS у Вікіпедії&lt;/a&gt;.&lt;/p&gt;</code></pre>
+
+                <h4>2. Внутрішні посилання (відносні URL)</h4>
+                <p>Ведуть на іншу сторінку або ресурс у межах того ж вебсайту. Шлях вказується відносно поточної сторінки.</p>
+                <p>На сторінку в тій же директорії (якщо <code>index.html</code> і <code>about.html</code> знаходяться в одній папці):</p>
+                <pre><code>&lt;p&gt;Перейти до &lt;a href="about.html"&gt;сторінки "Про нас"&lt;/a&gt;.&lt;/p&gt;</code></pre>
+                
+                <p>На сторінку в піддиректорії (якщо <code>laptops.html</code> знаходиться в папці <code>products</code>, яка є підпапкою поточної директорії):</p>
+                <pre><code>&lt;p&gt;Погляньте на наші &lt;a href="products/laptops.html"&gt;ноутбуки&lt;/a&gt;.&lt;/p&gt;</code></pre>
+                
+                <p>На сторінку в батьківській директорії (якщо поточна сторінка знаходиться в підпапці, а <code>index.html</code> — на рівень вище):</p>
+                <pre><code>&lt;p&gt;Повернутися до &lt;a href="../index.html"&gt;головної сторінки&lt;/a&gt;.&lt;/p&gt;</code></pre>
+
+                <h4>3. Посилання на розділ на тій же сторінці (якірні посилання)</h4>
+                <p>Дозволяють швидко переміщатися до певного розділу поточної сторінки. Для цього потрібно:</p>
+                <ol>
+                    <li>Створити "якір" (ідентифікатор) на елементі, до якого ви хочете перейти, використовуючи атрибут <code>id</code>:
+                        <pre><code>&lt;h2 id="section-contacts"&gt;Наші Контакти&lt;/h2&gt;</code></pre>
+                    </li>
+                    <li>Створити посилання, що вказує на цей <code>id</code> з префіксом <code>#</code>:
+                        <pre><code>&lt;p&gt;Перейти до розділу &lt;a href="#section-contacts"&gt;Контакти&lt;/a&gt;.&lt;/p&gt;</code></pre>
+                    </li>
+                </ol>
+
+                <h4>4. Посилання на файл для завантаження</h4>
+                <p>Якщо <code>href</code> вказує на файл, який браузер не може відобразити безпосередньо (наприклад, <code>.zip</code>, <code>.pdf</code>, <code>.doc</code>), він зазвичай запропонує завантажити його. Ви можете явно вказати завантаження за допомогою атрибута <code>download</code>.</p>
+<pre><code>&lt;p&gt;Завантажити наш &lt;a href="document.pdf" download&gt;PDF-файл&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Завантажити &lt;a href="archive.zip" download="my-archive.zip"&gt;архів з даними&lt;/a&gt;.&lt;/p&gt;</code></pre>
+                <p>Атрибут <code>download</code> без значення або зі значенням (яке буде використано як ім'я файлу при завантаженні) вказує браузеру, що ресурс потрібно завантажити.</p>
+
+                <h4>5. Посилання на адресу електронної пошти</h4>
+                <p>Відкриває поштовий клієнт користувача з попередньо заповненою адресою.</p>
+                <pre><code>&lt;p&gt;Зв'яжіться з нами: &lt;a href="mailto:info@example.com"&gt;info@example.com&lt;/a&gt;.&lt;/p&gt;</code></pre>
+                <p>Ви також можете додати тему та тіло листа:</p>
+                <pre><code>&lt;a href="mailto:info@example.com?subject=Питання щодо сайту&amp;body=Добрий день,"&gt;Надіслати листа&lt;/a&gt;</code></pre>
+
+                <h4>6. Посилання на номер телефону</h4>
+                <p>Особливо корисно для мобільних пристроїв, оскільки дозволяє телефонувати за номером.</p>
+                <pre><code>&lt;p&gt;Телефонуйте нам: &lt;a href="tel:+380XXXXXXXXX"&gt;+380 XXXXXXXXX&lt;/a&gt;.&lt;/p&gt;</code></pre>
+
+                <hr style="margin: 30px 0; border: 0; border-top: 1px solid #ccc;">
+
+                <h3>Важливі атрибути тегу <code>&lt;a&gt;</code></h3>
+                <ul>
+                    <li><strong><code>href</code></strong>: (Обов'язковий) URL-адреса призначення.</li>
+                    <li><strong><code>target</code></strong>: Визначає, де відкриється посилання:
+                        <ul>
+                            <li><code>_self</code> (за замовчуванням): Відкриває посилання в тому ж вікні/вкладці.</li>
+                            <li><code>_blank</code>: Відкриває посилання в новому вікні/вкладці. Дуже часто використовується для зовнішніх посилань.</li>
+                            <li><code>_parent</code>: Відкриває посилання у батьківському фреймі (якщо посилання знаходиться у фреймі).</li>
+                            <li><code>_top</code>: Відкриває посилання у верхньому фреймі (виходить з усіх фреймів).</li>
+                        </ul>
+                    </li>
+                    <li><strong><code>title</code></strong>: Додає спливаючу підказку, яка з'являється при наведенні курсору на посилання. Корисно для доступності та SEO.
+                        <pre><code>&lt;a href="https://www.openai.com" title="Відвідати офіційний сайт OpenAI"&gt;OpenAI&lt;/a&gt;</code></pre>
+                    </li>
+                    <li><strong><code>rel</code></strong>: Вказує взаємозв'язок між поточною сторінкою та цільовою URL-адресою:
+                        <ul>
+                            <li><code>noopener</code>: Запобігає тому, щоб нова сторінка мала доступ до об'єкта <code>window.opener</code> поточної сторінки.</li>
+                            <li><code>noreferrer</code>: Запобігає передачі HTTP-заголовка <code>Referer</code> на цільову сторінку.</li>
+                            <li><code>nofollow</code>: Вказує пошуковим системам не враховувати це посилання для ранжування сторінки. Використовується для посилань на недовірений контент (наприклад, коментарі користувачів).</li>
+                        </ul>
+                        <p>Часто ви побачите комбінацію: <code>rel="noopener noreferrer"</code>.</p>
+                    </li>
+                </ul>
+
+                <hr style="margin: 30px 0; border: 0; border-top: 1px solid #ccc;">
+
+                <p><strong>ПРИКЛАД ВИКОРИСТАННЯ РІЗНИХ ПОСИЛАНЬ</strong></p>
+
+                <div class="image-placeholder">
+                    <img src="9.jpg" alt="Приклад використання різних посилань">
+              
+                </div>
+<p>Вставка гіперпосилань — це ключовий елемент навігації та створення взаємопов'язаного вмісту в Інтернеті. Правильне використання атрибутів <code>href</code>, <code>target</code> та <code>rel</code> допоможе вам створювати ефективні та безпечні посилання.</p>
+
+                <hr style="margin: 40px 0; border: 0; border-top: 3px double #1a3b5c;">
+
+                <h3>Питання для самоконтролю:</h3>
+                <ol class="questions-list">
+                    <li>Що таке абсолютні та відносні URL-адреси? Чим вони відрізняються?</li>
+                    <li>Як реалізувати перехід до конкретного розділу на тій самій сторінці (якірне посилання)?</li>
+                    <li>Який атрибут і яке значення потрібно додати, щоб змусити браузер завантажувати файл, а не відкривати його?</li>
+                    <li>Як створити посилання для швидкого надсилання електронного листа або телефонного дзвінка?</li>
+                    <li>Для чого потрібні значення <strong>_blank</strong> та <strong>_self</strong> атрибута <strong>target</strong>?</li>
+                    <li>Які заходи безпеки забезпечує комбінація атрибутів <strong>rel="noopener noreferrer"</strong>?</li>
+                </ol>
+
+                 <main class="content">
+            
+            <div class="lesson-text">
+                <h3>Файл до уроку</h3>
+                <iframe src="https://drive.google.com/file/d/1cWnIEKzEasyLaog8VQzaZ1PTaL9nlCFu/preview"
+                        width="100%" 
+                        height="450" 
+                        allowfullscreen="true" 
+                        mozallowfullscreen="true" 
+                        webkitallowfullscreen="true">
+                </iframe>       
+            </div>
+        </main>
+    </div>
+
+    </div>
+
+    <footer class="main-footer">
+        <p>Електронний навчальний посібник. Розроблено для викладача.</p>
+    </footer>
+
+    <a href="#top" class="scroll-to-top" title="Повернутися нагору">▲</a>
+
+</body>
+</html>

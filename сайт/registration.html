@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Реєстрація - Електронний посібник</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  
+    <header class="main-header">
+        <div class="header-inner">
+            <h1>Електронний кабінет: Веб-дизайн</h1>
+            
+            <div class="search-box">
+                <input type="text" placeholder="Пошук...">
+                <button type="button">🔍</button>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        
+        <aside class="sidebar">
+            <h3>Розділи посібника</h3>
+            <ul class="lesson-nav">
+                <li><a href="index.html">Тема 1 Створення й підтримка веб-ресурсів</a></li>
+                <li><a href="#">Тема 2 Розробка веб-сайту</a></li>
+                <li><a href="#">Тема 3 Базові технології створення веб-сторінок</a></li>
+                <li><a href="#">Програми для навчання</a></li>
+            </ul>
+
+            <h3 class="nav-divider">Дії</h3>
+            <ul class="action-nav">
+                <li><a href="sources.html">Використані матеріали</a></li>
+                <li><a href="registration.html">Реєстрація студентів</a></li>
+                <li><a href="feedback.html">Зворотний зв'язок</a></li>
+            </ul>
+        </aside>
+
+        <main class="content">
+            <h2>Реєстрація нового студента</h2>
+            <p>Будь ласка, заповніть усі обов'язкові поля для доступу до навчальних матеріалів.</p>
+            
+            <form action="#" method="POST" class="custom-form">
+                
+                <div class="form-group">
+                    <label for="user-login">Логін (обов'язково):</label>
+                    <input type="text" id="user-login" name="login" placeholder="Введіть ваш логін..." required>
+                </div>
+
+                <div class="form-group">
+                    <label for="user-pass">Пароль (обов'язково):</label>
+                    <input type="password" id="user-pass" name="password" minlength="8" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="user-year">Рік народження:</label>
+                    <input type="number" id="user-year" name="year" min="1920" max="2026">
+                </div>
+
+                <div class="form-group radio-group">
+                    <label>Ваша стать:</label>
+                    <input type="radio" id="gender-male" name="gender" value="male">
+                    <label for="gender-male">Чоловік</label>
+                    
+                    <input type="radio" id="gender-female" name="gender" value="female">
+                    <label for="gender-female">Жінка</label>
+                </div>
+
+                <button type="submit" class="submit-btn">Зареєструватися</button>
+
+            </form>
+        </main>
+
+    </div>
+
+    <footer class="main-footer">
+        <p>Електронний навчальний посібник. Розроблено для викладача.</p>
+    </footer>
+<a href="#top" class="scroll-to-top" title="Повернутися нагору">▲</a>
+</body>
+</html>

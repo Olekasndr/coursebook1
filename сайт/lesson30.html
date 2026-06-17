@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Урок 30 ПР 1-2 СТВОРЕННЯ ТАБЛИЦЬ</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .homework-box {
+            background-color: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 15px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+        .variant-list {
+            column-count: 2;
+            column-gap: 40px;
+            margin-bottom: 30px;
+        }
+        .variant-list li {
+            margin-bottom: 5px;
+            break-inside: avoid-column;
+        }
+        @media (max-width: 768px) {
+            .variant-list {
+                column-count: 1;
+            }
+        }
+    </style>
+</head>
+<body id="top">
+
+    <header class="main-header">
+        <div class="header-inner">
+            <h1>Електронний кабінет: Веб-дизайн</h1>
+            
+            <div class="search-box">
+                <input type="text" placeholder="Пошук...">
+                <button type="button">🔍</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        
+   <aside class="sidebar">
+            <h3>Розділи посібника</h3>
+            <ul class="lesson-nav">
+                <li><a href="index.html#theme1">Тема 1 Створення й підтримка веб-ресурсів</a></li>
+                <li><a href="index.html#theme2">Тема 2 Розробка веб-сайту</a></li>
+                <li><a href="index.html#theme3">Тема 3 Базові технології створення веб-сторінок</a></li>
+                <li><a href="#">Програми для навчання</a></li>
+            </ul>
+
+            <h3 class="nav-divider">Дії</h3>
+            <ul class="action-nav">
+                <li><a href="sources.html">Використані матеріали</a></li>
+                <li><a href="registration.html">Реєстрація студентів</a></li>
+                <li><a href="feedback.html">Зворотний зв'язок</a></li>
+            </ul>
+        </aside>
+
+        <main class="content">
+            <h2>Урок 30 ПР 1-2 СТВОРЕННЯ ТАБЛИЦЬ</h2>
+            
+            <div class="lesson-text">
+                
+                <div class="homework-box">
+                    <h3 style="margin-top: 0; color: #856404;">Завдання до уроку:</h3>
+                    <ul>
+                        <li>Створити файл <strong>urok30_pr1_our_family.html</strong> та розмістити всі завдання за зразком і підписами</li>
+                        <li>Файли відправити в електронному кабінеті/strong>.</li>
+
+                    </ul>
+                </div>
+
+     <div class="lesson-text">
+                
+                <h3>Презентація 1</h3>
+                <iframe src="https://drive.google.com/file/d/1MKF9UNeh9q1UdEJ3TwPzaXUZl4M9fHN8/preview" 
+                        width="100%" 
+                        height="450" 
+                        allowfullscreen="true" 
+                        mozallowfullscreen="true" 
+                        webkitallowfullscreen="true">
+                </iframe>
+
+                <hr style="margin: 40px 0; border: 0; border-top: 2px dashed #cccccc;">
+
+                <h3>Презентація 2</h3>
+                <iframe src="https://drive.google.com/file/d/10nFsyFcec_cyW1a8RQva1metty_cDnhM/preview" 
+                        width="100%" 
+                        height="450" 
+                        allowfullscreen="true" 
+                        mozallowfullscreen="true" 
+                        webkitallowfullscreen="true">
+                </iframe>
+
+                <br><br><br>
+            </div>
+        </main>
+    </div>
+
+    <footer class="main-footer">
+        <p>Електронний навчальний посібник. Розроблено для викладача.</p>
+    </footer>
+
+    <a href="#top" class="scroll-to-top" title="Повернутися нагору">▲</a>
+
+</body>
+</html>
